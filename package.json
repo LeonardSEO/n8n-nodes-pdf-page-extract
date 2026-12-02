@@ -57,11 +57,11 @@
 		]
 	},
 	"devDependencies": {
-		"@n8n/node-cli": "0.55.4",
+		"@n8n/node-cli": "0.59.0",
 		"@types/node": "22.20.1",
 		"eslint": "9.29.0",
 		"n8n-workflow": "2.31.3",
-		"prettier": "3.9.10",
+		"prettier": "3.10.1",
 		"typescript": "5.9.3",
 		"vitest": "3.2.7"
 	},
