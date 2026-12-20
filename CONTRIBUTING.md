@@ -49,4 +49,4 @@ A monthly workflow also updates `pdfjs-dist`, `@n8n/node-cli`, and `prettier`, a
 
 ## License
 
-By contributing to this project, you agree that your contributions will be licensed under the project's [MIT License](LICENSE.md).
+See [LICENSE.md](LICENSE.md) for the terms covering this fork and its upstream material.

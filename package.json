@@ -17,7 +17,7 @@
 		"self-hosted",
 		"no api key"
 	],
-	"license": "MIT",
+	"license": "SEE LICENSE IN LICENSE.md",
 	"homepage": "https://github.com/LeonardSEO/n8n-nodes-pdf-page-extract",
 	"author": {
 		"name": "LeonardSEO",

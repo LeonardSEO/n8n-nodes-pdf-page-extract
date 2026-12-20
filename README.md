@@ -3,7 +3,7 @@
 [![npm version](https://img.shields.io/npm/v/n8n-nodes-free-pdf-to-text)](https://www.npmjs.com/package/n8n-nodes-free-pdf-to-text)
 [![npm downloads](https://img.shields.io/npm/dm/n8n-nodes-free-pdf-to-text)](https://www.npmjs.com/package/n8n-nodes-free-pdf-to-text)
 [![CI](https://github.com/LeonardSEO/n8n-nodes-pdf-page-extract/actions/workflows/ci.yml/badge.svg)](https://github.com/LeonardSEO/n8n-nodes-pdf-page-extract/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](./LICENSE.md)
+[![License: MITNC-1.0 + MIT](https://img.shields.io/badge/license-MITNC--1.0%20%2B%20MIT-blue)](./LICENSE.md)
 
 Extract text from PDF files inside your self-hosted n8n instance. No API key, no per-page fees, and your documents never leave your server.
 
@@ -175,4 +175,4 @@ Report bugs and request features in [GitHub Issues](https://github.com/LeonardSE
 
 Maintained by [LeonardSEO](https://github.com/LeonardSEO). Based on the MIT-licensed [n8n PDF Page Extract](https://github.com/OscarWeijman/n8n-nodes-pdf-page-extract) node by [Oscar Weijman](https://github.com/OscarWeijman), who created the original page-by-page extraction. This fork adds a modern parser and the features above.
 
-Released under the [MIT License](./LICENSE.md).
+LeonardSEO’s original contributions are licensed under [MITNC-1.0](LICENSE.md). Upstream material remains under [MIT](LICENSE.md).
