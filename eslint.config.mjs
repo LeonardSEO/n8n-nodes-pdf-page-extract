@@ -12,6 +12,8 @@ export default [
 	{
 		files: ['package.json'],
 		rules: {
+			// The default rule requires MIT alone. test/license.test.ts checks both grants.
+			'n8n-nodes-base/community-package-json-license-not-default': 'off',
 			// PDF extraction requires the parser at runtime for self-hosted n8n installations.
 			'@n8n/community-nodes/no-runtime-dependencies': 'off',
 		},
